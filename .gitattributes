@@ -1,0 +1,5 @@
+# Git LFS — file model besar (binary) tidak efisien disimpan langsung di git history
+saved_model/variables/variables.data-00000-of-00001 filter=lfs diff=lfs merge=lfs -text
+*.pb filter=lfs diff=lfs merge=lfs -text
+*.tflite filter=lfs diff=lfs merge=lfs -text
+tfjs_model/*.bin filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,21 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# --- Environment & Secrets ---
+.env
+.env.*
+kaggle.json
+
+# --- Dataset cache (diunduh ulang otomatis via kagglehub, jangan ikut ter-commit) ---
+.cache/
+*.zip
+!Submission.zip
+
+# --- OS / Editor ---
+.DS_Store
+.vscode/
+
+# Catatan: saved_model/, tflite/, tfjs_model/ SENGAJA TIDAK di-ignore
+# karena merupakan deliverable wajib submission.
